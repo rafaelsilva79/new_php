@@ -1,10 +1,21 @@
 <?php
 $timezones = [
     'America/New_York',
+    'America/Los_Angeles',
+    'America/Sao_Paulo',
     'Europe/London',
     'Europe/Paris',
+    'Europe/Berlin',
+    'Europe/Moscow',
+    'Africa/Johannesburg',
+    'Africa/Cairo',
     'Asia/Tokyo',
-    'Australia/Sydney'
+    'Asia/Shanghai',
+    'Asia/Kolkata',
+    'Asia/Dubai',
+    'Australia/Sydney',
+    'Pacific/Auckland',
+    'Pacific/Honolulu'
 ];
 
 foreach ($timezones as $zone) {
